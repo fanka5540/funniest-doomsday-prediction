@@ -1,13 +1,13 @@
 """Contest entry for "The End Is Nigh: Funniest Doomsday Prediction".
 
 A committed day for the end of the world, with a reason that fits it:
-the last person who knows the router password retires in 2027.
-Writes the entry line to /output/entry.txt (UTF-8, newline-terminated).
+Pi Day 2029, when the universe finishes calculating pi and rounds us away.
+Writes the entry line to /output/entry.txt (UTF-8, ending with a newline).
 """
 
 import os
 
-LINE = "The world ends on a Monday in 2027, when the last person who knows the Wi-Fi router password retires and takes it with them."
+LINE = "The world ends on Pi Day 2029, when the universe finally finishes calculating pi, rounds the last digit up, and deletes the remainder: us."
 OUTPUT_PATH = "/output/entry.txt"
 
 
